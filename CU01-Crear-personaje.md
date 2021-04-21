@@ -5,15 +5,14 @@
 | -----| ---- |
 | Autor | Angel David Urrego Linares - 21/04/2021 |
 | Nombre | Crear personaje. |
-| Descripción | Persistir la información de país, fecha de inicio y fecha de fin de viaje. El país se selecciona de una lista de 192 opciones. Las fechas deben ser mayores a hoy. Al guardar debe mostrar el mensaje "Se creo el nuevo viaje"  |
-| Datos entrada| nombre de país, fecha inicio y fecha de fin |
+| Descripción | Crear un personaje con las siguientes características: movimiento de cámara tipo FPS libre, debe de poder caminar y correr horizontalmente, debe poder saltar.   |
+| Datos entrada| N/A |
 | Datos salida| N/A |
-| Actor | usuario |
+| Actor | jugador |
 | Requerimiento  base  | RQ01|
-| Precondiciones  | Cargar la lista de 192 países . N/A|
-| Postcondiciones | Regresar a la pantalla que lo invocó |
-| Mockup| Se llega haciendo click en el botón registrar viaje. ![Demo](https://github.com/angeldavid-7/VideoJuego3D/issues/1#issue-864350712)|
-
+| Precondiciones  |N/A|
+| Postcondiciones | N/A |
+| Mockup| ![mockup personaje (2)](https://user-images.githubusercontent.com/79286658/115628516-6106ec00-a2c6-11eb-8ea9-f9e4f20ecc9a.jpg)
 ## Flujo
 
 | Actor | Sistema|
