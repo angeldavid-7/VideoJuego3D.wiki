@@ -12,7 +12,7 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | Cargar la lista de 192 países . N/A|
 | Postcondiciones | Regresar a la pantalla que lo invocó |
-| Mockup| Se llega haciendo click en el botón registrar viaje. ![Demo (1)]()|
+| Mockup| Se llega haciendo click en el botón registrar viaje. ![Demo (1)](https://github.com/angeldavid-7/VideoJuego3D/issues/1#issue-864350712)|
 
 ## Flujo
 
