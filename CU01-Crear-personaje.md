@@ -6,7 +6,7 @@
 | Autor | Angel David Urrego Linares - 21/04/2021 |
 | Nombre | Crear personaje. |
 | Descripción | Crear un personaje con las siguientes características: movimiento de cámara tipo FPS libre, debe de poder caminar y correr horizontalmente, debe poder saltar.   |
-| Datos entrada| N/A |
+| Datos entrada| movimiento del personaje|
 | Datos salida| N/A |
 | Actor | jugador |
 | Requerimiento  base  | RQ01|
@@ -17,16 +17,15 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Registrar los datos entrada |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que las fechas sean mayores a hoy|
-| | 5. Persistir la información, y devolver mensaje de éxito |
-| | 6. Mostrar en pantalla el mensaje de éxito |
+| 1. presionar una tecla para mover el personaje o mover el mouse para manejar la vista del personaje |  |
+| | 2. Validar movimiento se efectuó para mover el personaje  |
+| | 3. mover el personaje|
+
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
+| 3. se presiono una tecla que no esta asociada a un movimiento | 3.1. no mover el personaje  |
+|  | 3.2. esperar a que el actor presione otra tecla|
 |  | 3.3. Volver a la pantalla de almacenar|
