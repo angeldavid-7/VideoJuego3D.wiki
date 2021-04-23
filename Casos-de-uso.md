@@ -6,3 +6,4 @@
 | [CU02](CU02-Construir-desafio-del-primer-nivel) | Construir desafío del primer nivel.   | Alta | 
 | [CU03](CU03-Crear-personaje) | Crear personaje.   | Alta | 
 | [CU04](CU04-Crear-Menu-principal) | Crear menú principal.   |Baja | 
+| [CU05](CU05-Crear-Cerditos) | Crear créditos.   |Baja | 
