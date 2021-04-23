@@ -12,7 +12,7 @@
 | Requerimiento  base  | RQ02|
 | Precondiciones  |cargar el personaje, |
 | Postcondiciones | redirigir a una escena en donde se muestre el mensaje de victoria y los dos botones|
-| Mockup| ![nivel 1](https://user-images.githubusercontent.com/79286658/115931548-ec13ed80-a450-11eb-8b63-e4efab00ae86.png)
+| Mockup| En proceso de construccion. prototipo 1 ![nivel 1](https://user-images.githubusercontent.com/79286658/115931548-ec13ed80-a450-11eb-8b63-e4efab00ae86.png)
 ## Flujo
 
 | Actor | Sistema|
