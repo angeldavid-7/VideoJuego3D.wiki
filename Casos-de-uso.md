@@ -2,4 +2,14 @@
 
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
-| [CU01](CU01-Crear-personaje) | Almacenar un destino de viaje.   | Alta | 
+| [CU01](CU01-Crear-personaje) | Crear personaje.   | Alta | 
+| [CU02](CU01-Crear-personaje) | Crear personaje.   | Alta | 
+| [CU03](CU01-Crear-personaje) | Crear personaje.   | Alta | 
+| [CU04](CU01-Crear-personaje) | Crear personaje.   | Alta | 
+| [CU05](CU01-Crear-personaje) | Crear personaje.   | Alta | 
+| [CU06](CU01-Crear-personaje) | Crear personaje.   | Alta | 
+| [CU07](CU01-Crear-personaje) | Crear personaje.   | Alta | 
+| [CU08](CU01-Crear-personaje) | Crear personaje.   | Alta | 
+| [CU09](CU01-Crear-personaje) | Crear personaje.   | Alta | 
+| [CU10](CU01-Crear-personaje) | Crear personaje.   | Alta | 
+| [CU11](CU01-Crear-personaje) | Crear personaje.   | Alta | 
