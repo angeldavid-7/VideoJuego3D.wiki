@@ -28,4 +28,3 @@
 | -----| ---- |
 | 3. se presiono una tecla que no esta asociada a un movimiento | 3.1. no mover el personaje  |
 |  | 3.2. esperar a que el actor presione otra tecla|
-|  | 3.3. Volver a la pantalla de almacenar|
