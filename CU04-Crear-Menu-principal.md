@@ -9,7 +9,7 @@
 | Datos entrada| N/A |
 | Datos salida| N/A |
 | Actor | jugador |
-| Requerimiento  base  | RQ03|
+| Requerimiento  base  | RQ04|
 | Precondiciones  |Abrir el juego o dar click al boton "volver al menu principal" al terminar el juego|
 | Postcondiciones | redirigir a la ventana correspondiente a cada boton |
 | Mockup| ![Gui menu principal (1)](https://user-images.githubusercontent.com/79286658/115934445-a4906000-a456-11eb-9da0-55d59476e725.jpg) ![fondo menu principal](https://user-images.githubusercontent.com/79286658/115934435-a0fcd900-a456-11eb-8ffd-58c426baa299.jpg) ![NPC menu principal](https://user-images.githubusercontent.com/79286658/115934441-a35f3300-a456-11eb-833d-3b08bda0d321.jpg)
