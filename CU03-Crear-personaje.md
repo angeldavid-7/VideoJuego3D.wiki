@@ -9,7 +9,7 @@
 | Datos entrada| movimiento del personaje|
 | Datos salida| N/A |
 | Actor | jugador |
-| Requerimiento  base  | RQ01|
+| Requerimiento  base  | RQ03|
 | Precondiciones  |N/A|
 | Postcondiciones | N/A |
 | Mockup| ![mockup personaje (2)](https://user-images.githubusercontent.com/79286658/115628516-6106ec00-a2c6-11eb-8ea9-f9e4f20ecc9a.jpg)
