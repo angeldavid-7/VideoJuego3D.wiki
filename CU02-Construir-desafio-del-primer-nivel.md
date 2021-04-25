@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | Angel David Urrego Linares - 21/04/2021 |
 | Nombre | Construir desafío del primer nivel |
-| Descripción | Caso de uso: Construir un desafío de tipo puzle para el primer nivel en donde deben de haber 5 objetos escondidos que el jugador podrá tomar dentro del nivel, Crear un contador el cual indique cuántos objetos se deben de recoger y cuantos ha recogido el jugador, si el número de objetos recogidos por el jugador es el mismo que la cantidad de objetos en el nivel, se debe de abrir una puerta ubicada al final del nivel, cuando el jugador cruce dicha puerta, mostrar en pantalla el siguiente texto “Fin de la prueba, ¡Ganaste!” y dos botones: uno que redirige al menú principal y otro que cierra el juego.|
+| Descripción | Caso de uso: Construir un desafío de tipo puzle para el primer nivel en donde deben de haber 5 objetos escondidos que el jugador podrá tomar dentro del nivel, Crear un contador el cual indique cuántos objetos se deben de recoger y cuantos ha recogido el jugador, si el número de objetos recogidos por el jugador es el mismo que la cantidad de objetos en el nivel, se debe de abrir una puerta ubicada al final del nivel, cuando el jugador cruce dicha puerta, mostrar en pantalla el siguiente texto “Fin de la prueba, Ganaste!” y dos botones: uno que redirige al menú principal y otro que cierra el juego.|
 | Datos entrada|N/A|
 | Datos salida|N/A|
 | Actor | jugador |
