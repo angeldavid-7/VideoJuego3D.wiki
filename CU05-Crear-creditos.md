@@ -12,8 +12,7 @@
 | Requerimiento  base  |RQ05|
 | Precondiciones  |Dar click en el botón Créditos|
 | Postcondiciones | Redirigir al menú principal |
-| Mockup| En proceso de creación
-## Flujo
+| Mockup| ![creditos](https://user-images.githubusercontent.com/79286658/115977709-214b3900-a540-11eb-88f9-3fd4a8adac94.png)## Flujo
 
 | Actor | Sistema|
 | -----| ---- |
