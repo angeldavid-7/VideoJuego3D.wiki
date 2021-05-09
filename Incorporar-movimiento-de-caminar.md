@@ -5,8 +5,8 @@
 | -----| ---- |
 | Autor | Angel David Urrego Linares - 21/04/2021 |
 | Nombre | Crear personaje. |
-| Descripción | Incorporar el movimiento de caminar al personaje ya creado,  |
-| Datos entrada| teclas del teclado asignadas al movimiento de caminar (W,A,S,D) |
+| Descripción | Incorporar el movimiento de caminar al personaje ya creado, el jugador deberá de presionar una de las teclas (W, A, S, D" para efectuar esta acción |
+| Datos entrada| teclas asignadas al movimiento de caminar (W,A,S,D) |
 | Datos salida| el personaje caminando |
 | Actor | jugador |
 | Requerimiento  base  | RQ01|
