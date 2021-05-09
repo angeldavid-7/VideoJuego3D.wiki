@@ -1,4 +1,4 @@
-### Incorporar movimiento de correr
+### Incorporar movimiento de caminar
 ## Identificación
 
 | Campo| Información|
