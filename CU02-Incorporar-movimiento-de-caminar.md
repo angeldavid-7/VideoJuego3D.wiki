@@ -4,7 +4,7 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Angel David Urrego Linares - 21/04/2021 |
-| Nombre | Crear personaje. |
+| Nombre | Incorporar movimiento de caminar. |
 | Descripción | Incorporar el movimiento de caminar al personaje ya creado, el jugador deberá de presionar una de las teclas (W, A, S, D" para efectuar esta acción |
 | Datos entrada| teclas asignadas al movimiento de caminar (W,A,S,D) |
 | Datos salida| el personaje caminando |
