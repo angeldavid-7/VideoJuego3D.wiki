@@ -4,7 +4,7 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Angel David Urrego Linares - 21/04/2021 |
-| Nombre | Crear personaje. |
+| Nombre | Incorporar movimiento de correr. |
 | Descripción | Incorporar el movimiento de correr al personaje ya creado, el jugador debera de presionar una de las teclas (W, A, S, D) y tambien la tecla "Shift" para efectuar esta accion  |
 | Datos entrada| teclas asignadas al movimiento de correr (W,A,S,D) + "Shift" |
 | Datos salida| el personaje corriendo |
