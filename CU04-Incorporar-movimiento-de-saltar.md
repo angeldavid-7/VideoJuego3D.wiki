@@ -4,7 +4,7 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Angel David Urrego Linares - 21/04/2021 |
-| Nombre | Crear personaje. |
+| Nombre | Incorporar movimiento de saltar. |
 | Descripción | Incorporar el movimiento de saltar al personaje ya creado, el jugador deberá de presionar la tecla "Espacio" para efectuar esta acción |
 | Datos entrada| teclas asignadas al movimiento de saltar (Espacio) |
 | Datos salida| el personaje saltando|
