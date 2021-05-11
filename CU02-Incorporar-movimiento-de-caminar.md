@@ -16,7 +16,6 @@
 ## Flujo
 | Actor | Sistema|
 | -----| ---- |
-| -----| ---- |
 | 1. Mantener presionada una de las teclas del movimiento (W, A, S, D)|  |
 | | 2. Validar la tecla presionada, si la tecla es "W" mover hacia adelante, si la tecla es  "S" mover hacia atrás, si la tecla es "A" mover hacia la izquierda, si la tecla es "D" mover hacia la derecha |
 | | 3. mover el personaje|
