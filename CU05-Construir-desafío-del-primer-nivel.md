@@ -12,7 +12,7 @@
 | Requerimiento  base  | RQ02|
 | Precondiciones  |cargar el personaje |
 | Postcondiciones | redirigir a una escena en donde se muestre el mensaje de victoria |
-| Mockup| En proceso de construcción. prototipo 1 ![nivel 1](https://user-images.githubusercontent.com/79286658/115931548-ec13ed80-a450-11eb-8b63-e4efab00ae86.png) objeto a buscar ![img033](https://user-images.githubusercontent.com/79286658/115976126-67989c00-a530-11eb-88ba-b1457c3e8cb3.jpg) Diseño artístico del nivel ![laboratorio](https://user-images.githubusercontent.com/79286658/115976621-6f0e7400-a535-11eb-9d24-9f5f4ed3a775.png) 
+| Mockup| En proceso de construcción. objeto a buscar ![img033](https://user-images.githubusercontent.com/79286658/115976126-67989c00-a530-11eb-88ba-b1457c3e8cb3.jpg) Diseño artístico del nivel ![laboratorio](https://user-images.githubusercontent.com/79286658/115976621-6f0e7400-a535-11eb-9d24-9f5f4ed3a775.png) 
 
 | Actor | Sistema|
 | -----| ---- |
