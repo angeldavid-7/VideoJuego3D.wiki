@@ -12,8 +12,7 @@
 | Requerimiento  base  | RQ02|
 | Precondiciones  |El jugador haya recolectado una llave |
 | Postcondiciones | al llegar el contador a 5 abrir la puerta ubicada al final del nivel |
-| Mockup| En proceso de construcción. prototipo 1 ![nivel 1](https://user-images.githubusercontent.com/79286658/115931548-ec13ed80-a450-11eb-8b63-e4efab00ae86.png) objeto a buscar ![img033](https://user-images.githubusercontent.com/79286658/115976126-67989c00-a530-11eb-88ba-b1457c3e8cb3.jpg) Diseño artístico del nivel ![laboratorio](https://user-images.githubusercontent.com/79286658/115976621-6f0e7400-a535-11eb-9d24-9f5f4ed3a775.png) pantalla al ganar el nivel ![ganaste](https://user-images.githubusercontent.com/79286658/115977515-974ea080-a53e-11eb-8881-1f836f46735b.jpg)
-## Flujo
+| Mockup| ![Contador](https://user-images.githubusercontent.com/79286658/117866397-b6e30a00-b25c-11eb-8f97-f135a1646aae.jpg)
 
 | Actor | Sistema|
 | -----| ---- |
