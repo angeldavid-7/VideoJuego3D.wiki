@@ -1,10 +1,10 @@
-### Mostrar en pantalla mensaje de victoria y dos botones
+### Mostrar en pantalla mensaje "GANASTE!" y dos botones
 ## Identificación
 
 | Campo| Información|
 | -----| ---- |
 | Autor | Angel David Urrego Linares - 21/04/2021 |
-| Nombre | Mostrar en pantalla mensaje de victoria y dos botones |
+| Nombre | Mostrar en pantalla mensaje "GANASTE!" y dos botones |
 | Descripción |Mostrar en pantalla el siguiente texto “Fin de la prueba, Ganaste!” y dos botones: uno que redirige al menú principal y otro que cierra el juego. Esto solo se debe de mostrar cuando el jugador pase por la puerta al final del nivel|
 | Datos entrada|Ubicación del jugador, ubicación de la puerta|
 | Datos salida|N/A|
