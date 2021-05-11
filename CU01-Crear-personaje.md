@@ -26,5 +26,6 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 3. el jugador intenta mover la vista del personaje hacia un ángulo inalcanzable | 3.1. dejar la vista del personaje en el ultimo movimiento valido hecho por el jugador |
+| 3. el jugador intenta mover la vista del personaje hacia un ángulo inalcanzable |  |
+| | 3.1. dejar la vista del personaje en el ultimo movimiento valido hecho por el jugador |
 |  | 3.2. esperar a que el jugador mueva la vista del personaje a un ángulo permitido|
