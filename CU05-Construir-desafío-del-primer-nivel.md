@@ -10,11 +10,11 @@
 | Datos salida|N/A|
 | Actor | jugador |
 | Requerimiento  base  | RQ02|
-| Precondiciones  |cargar el personaje |
-| Postcondiciones | redirigir a una escena en donde se muestre el mensaje de victoria |
+| Precondiciones  |Cargar el personaje |
+| Postcondiciones |Redirigir a una escena en donde se muestre el mensaje de victoria |
 | Mockup| En proceso de construcción. objeto a buscar ![img033](https://user-images.githubusercontent.com/79286658/115976126-67989c00-a530-11eb-88ba-b1457c3e8cb3.jpg) Diseño artístico del nivel ![laboratorio](https://user-images.githubusercontent.com/79286658/115976621-6f0e7400-a535-11eb-9d24-9f5f4ed3a775.png) 
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. el jugador pasa por encima del objeto |  |
-| | 2. desaparecer el objeto |
+| 1. El jugador pasa por encima del objeto |  |
+| | 2. Desaparecer el objeto |
