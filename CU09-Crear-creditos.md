@@ -8,7 +8,7 @@
 | Descripción | Crear una escena en donde se muestre: desarrollador, usuario, modelos utilizados, sonidos utilizados, ayudantes en la creación (si hay), beta testers (personas que probaron el juego y ayudaron a encontrar errores en el mismo) y cualquier licencia o material que exija derechos de autor, también debe de haber un botón que redireccione al menú principal  |
 | Datos entrada| N/A |
 | Datos salida| N/A |
-| Actor | jugador |
+| Actor | Jugador |
 | Requerimiento  base  |RQ05|
 | Precondiciones  |Dar click en el botón Créditos en el menú principal|
 | Postcondiciones | Redirigir al menú principal |
@@ -17,7 +17,7 @@
 
 | Actor | Sistema|
 | -----| ---- |
-|  | 1. mostrar los datos requeridos con un desplazamiento vertical |
-| 2. da click en el botón volver |  |
+|  | 1. Mostrar los datos requeridos con un desplazamiento vertical |
+| 2. Da click en el botón volver |  |
 | | 3. Redireccionar al menú principal  |
 
