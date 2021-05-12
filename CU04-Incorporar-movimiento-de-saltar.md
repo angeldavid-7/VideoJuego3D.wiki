@@ -6,8 +6,8 @@
 | Autor | Angel David Urrego Linares - 21/04/2021 |
 | Nombre | Incorporar movimiento de saltar. |
 | Descripción | Incorporar el movimiento de saltar al personaje ya creado, el jugador deberá de presionar la tecla "Espacio" para efectuar esta acción |
-| Datos entrada| teclas asignadas al movimiento de saltar (Espacio) |
-| Datos salida| el personaje saltando|
+| Datos entrada| Teclas asignadas al movimiento de saltar (Espacio) |
+| Datos salida| El personaje saltando|
 | Actor | jugador |
 | Requerimiento  base  | RQ01|
 | Precondiciones  |N/A|
@@ -17,7 +17,7 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. presionar la tecla "Espacio"|  |
+| 1. Presionar la tecla "Espacio"|  |
 | | 2. Validar la tecla presionada |
 | | 3. Mover hacia arriba el personaje y después hacia abajo en el eje y |
 
