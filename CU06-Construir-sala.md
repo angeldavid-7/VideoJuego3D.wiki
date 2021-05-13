@@ -1,10 +1,10 @@
-### Incorporar movimiento de saltar
+### Construir sala
 ## Identificación
 
 | Campo| Información|
 | -----| ---- |
 | Autor | Angel David Urrego Linares - 21/04/2021 |
-| Nombre | Incorporar movimiento de saltar. |
+| Nombre | Construir sala. |
 | Descripción | Construir una sala en la cual el jugador pueda interactuar con diferentes elementos de esta. Dichos elementos son los siguientes: puertas que se puedan abrir oprimiendo la tecla “Tab” al pie de ellas, botones que accionen una puerta a distancia o muevan un objeto del escenario, el jugador podrá interactuar con ellos oprimiendo la tecla “Tab” al pie de estos, objetos que exploten o muevan otros elementos del escenario cuando el jugador les dispare con la pistola incorporada al personaje y sus respectivas acciones del caso de uso 05. |
 | Datos entrada| Tecla "Tab", Acciones pertenecientes al caso de uso 05|
 | Datos salida| Movimiento de algunos objetos de la sala|
