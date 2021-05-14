@@ -11,7 +11,7 @@
 | Actor | Jugador |
 | Requerimiento  base  | RQ02|
 | Precondiciones  |caso de uso 08 |
-| Postcondiciones | caso de uso ??|
+| Postcondiciones | caso de uso 10|
 | Mockup| Pantalla al ganar el nivel ![ganaste](https://user-images.githubusercontent.com/79286658/115977515-974ea080-a53e-11eb-8881-1f836f46735b.jpg)
 
 ## Flujo
