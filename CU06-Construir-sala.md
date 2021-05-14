@@ -12,7 +12,10 @@
 | Requerimiento  base  | RQ02|
 | Precondiciones  |Caso de uso 01, Caso de uso 02, Caso de uso 03, Caso de uso 04, Caso de uso 05 |
 | Postcondiciones |N/A|
-| Mockup| ![mockup personaje (2)](https://user-images.githubusercontent.com/79286658/115628516-6106ec00-a2c6-11eb-8ea9-f9e4f20ecc9a.jpg)
+| Mockup| Diseño de la sala ![laboratorio](https://user-images.githubusercontent.com/79286658/115976621-6f0e7400-a535-11eb-9d24-9f5f4ed3a775.png) Boton ![img039](https://user-images.githubusercontent.com/79286658/118214158-d9c81680-b434-11eb-955c-6b12f71a5981.jpg) objetos explosivos ![Oil_Barrel_1 png944615F2-0053-476A-89B4-087AD299181ELarge](https://user-images.githubusercontent.com/79286658/118215098-8a82e580-b436-11eb-88b4-e3200fb331ef.jpg) objeto a disparar ![D_NQ_NP_982081-MLM31234331805_062019-W](https://user-images.githubusercontent.com/79286658/118215394-1432b300-b437-11eb-838d-3d143da32c26.jpg)
+***
+  
+
 ## Flujo
 
 | Actor | Sistema|
@@ -29,3 +32,4 @@
 | | 10. Validar si el objeto se puede accionar disparandole|
 | | 11. Mover el elemento al cual esta vinculado|
 
+> 
