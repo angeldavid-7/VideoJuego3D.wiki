@@ -10,9 +10,9 @@
 | Datos salida |N/A|
 | Actor | Jugador |
 | Requerimiento  base  | RQ02|
-| Precondiciones  |caso de uso 08 |
-| Postcondiciones | caso de uso 10|
-| Mockup| Pantalla al ganar el nivel ![ganaste](https://user-images.githubusercontent.com/79286658/115977515-974ea080-a53e-11eb-8881-1f836f46735b.jpg)
+| Precondiciones  |Caso de uso 08 |
+| Postcondiciones | Caso de uso 10|
+| Mockup| Puerta gigante ![puerta grande](https://user-images.githubusercontent.com/79286658/118216170-9ec7e200-b438-11eb-9da6-fa873ecea28d.png)Pantalla al ganar el nivel ![ganaste](https://user-images.githubusercontent.com/79286658/115977515-974ea080-a53e-11eb-8881-1f836f46735b.jpg)
 
 ## Flujo
 | Actor | Sistema|
@@ -21,7 +21,7 @@
 | | 2. Se abre la puerta gigante al final de la sala|
 | 3. El jugador pasa por la puerta al final del nivel|  |
 | | 4. Comprobar que la posición del jugador coincide con la posición de la puerta |
-| | 5.  mostrar el mensaje "GANASTE" y los dos botones: redirigir al menú principal y cerrar el juego |
+| | 5.  Mostrar el mensaje "GANASTE" y los dos botones: redirigir al menú principal y cerrar el juego |
 
 
 
