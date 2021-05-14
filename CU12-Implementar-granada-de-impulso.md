@@ -1,4 +1,4 @@
-### Incorporar movimiento de saltar
+### Implementar granada de impulso
 ## Identificación
 
 | Campo| Información|
