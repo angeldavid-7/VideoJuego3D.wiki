@@ -5,9 +5,11 @@
 | [CU01](CU01-Crear-personaje) | Crear personaje.   | Alta | 
 | [CU02](CU02-Incorporar-movimiento-de-caminar) | Incorporar movimiento de caminar. | Alta| 
 | [CU03](CU03-Incorporar-movimiento-de-correr) | Incorporar movimiento de correr.   | baja| 
-| [CU04](CU04-Incorporar-movimiento-de-saltar) | Incorporar movimiento de saltar.   | Alta | 
-| [CU05](CU05-Construir-desafío-del-primer-nivel) | Construir desafío del primer nivel. | Alta |
-| [CU06](CU06-Crear-el-contador-de-objetos) | Crear el contador de objetos.   | media |
-| [CU07](CU07-Mostrar-en-pantalla-mensaje-"GANASTE!"-y-dos-botones) | Mostrar en pantalla mensaje "GANASTE!" y dos botones | Baja | 
-| [CU08](CU08-Crear-Menu-principal) | Crear menú principal.   |Baja | 
-| [CU09](CU09-Crear-creditos) | Crear créditos.   |Baja | 
+| [CU04](CU04-Incorporar-movimiento-de-saltar) | Incorporar movimiento de saltar.   | Alta |
+| [CU05](CU05-Incorporar-acciones-de-la-pistola) | Incorporar acciones de la pistola.   | media |
+| [CU06](CU06-Construir-sala) | Construir sala.   | Alta|
+| [CU07](CU07-Implementar-desafío-buscar-y-recoger-objetos) | Implementar desafío buscar y recoger objetos.   | media | 
+| [CU08](CU08-Crear-el-contador-de-objetos) | Crear el contador de objetos. | Alta |
+| [CU09](CU09--Implementar-puerta-con-mensaje-de-victoria) |    | media |
+| [CU10](CU10-Crear-Menu-principal) | Crear menú principal.   |Baja | 
+| [CU11](CU11-Crear-creditos) | Crear créditos.   |Baja | 
