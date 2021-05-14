@@ -12,7 +12,8 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  |Caso de uso 01|
 | Postcondiciones |N/A|
-| Mockup| ![mockup personaje (2)](https://user-images.githubusercontent.com/79286658/115628516-6106ec00-a2c6-11eb-8ea9-f9e4f20ecc9a.jpg)
+| Mockup| ![mockup personaje (2)](https://user-images.githubusercontent.com/79286658/115628516-6106ec00-a2c6-11eb-8ea9-f9e4f20ecc9a.jpg) modo apuntar del arma ![img038](https://user-images.githubusercontent.com/79286658/118213875-66bea000-b434-11eb-80ec-0497afa5798a.jpg)
+
 ## Flujo
 
 | Actor | Sistema|
