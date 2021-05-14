@@ -10,6 +10,6 @@
 | [CU06](CU06-Construir-sala) | Construir sala.   | Alta|
 | [CU07](CU07-Implementar-desafío-buscar-y-recoger-objetos) | Implementar desafío buscar y recoger objetos.   | media | 
 | [CU08](CU08-Crear-el-contador-de-objetos) | Crear el contador de objetos. | Alta |
-| [CU09](CU09--Implementar-puerta-con-mensaje-de-victoria) |    | media |
+| [CU09](CU09--Implementar-puerta-con-mensaje-de-victoria) |  Implementar puerta con mensaje de victoria  | media |
 | [CU10](CU10-Crear-Menu-principal) | Crear menú principal.   |Baja | 
 | [CU11](CU11-Crear-creditos) | Crear créditos.   |Baja | 
