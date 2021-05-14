@@ -13,3 +13,4 @@
 | [CU09](CU09--Implementar-puerta-con-mensaje-de-victoria) |  Implementar puerta con mensaje de victoria  | media |
 | [CU10](CU10-Crear-Menu-principal) | Crear menú principal.   |Baja | 
 | [CU11](CU11-Crear-creditos) | Crear créditos.   |Baja | 
+| [CU12](CU12-Implementar-granada-de-impulso) | Implementar granada de impulso.   |Baja | 
