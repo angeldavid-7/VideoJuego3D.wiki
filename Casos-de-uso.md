@@ -2,8 +2,8 @@
 
 | Código| Nombre corto | Prioridad | Estado
 |-------------------------|---------------|-------------------------|-------------------------|
-| [CU01](CU01-Crear-personaje) | Crear personaje.   | Alta | En construcción | 
-| [CU02](CU02-Incorporar-movimiento-de-caminar) | Incorporar movimiento de caminar. | Alta| | 
+| [CU01](CU01-Crear-personaje) | Crear personaje.   | Alta | Hecho | 
+| [CU02](CU02-Incorporar-movimiento-de-caminar) | Incorporar movimiento de caminar. | Alta| En construcción| 
 | [CU03](CU03-Incorporar-movimiento-de-correr) | Incorporar movimiento de correr.   | baja|  |
 | [CU04](CU04-Incorporar-movimiento-de-saltar) | Incorporar movimiento de saltar.   | Alta | |
 | [CU05](CU05-Incorporar-acciones-de-la-pistola) | Incorporar acciones de la pistola.   | media | |
