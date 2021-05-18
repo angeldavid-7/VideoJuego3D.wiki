@@ -3,9 +3,9 @@
 | Código| Nombre corto | Prioridad | Estado
 |-------------------------|---------------|-------------------------|-------------------------|
 | [CU01](CU01-Crear-personaje) | Crear personaje.   | Alta | Hecho | 
-| [CU02](CU02-Incorporar-movimiento-de-caminar) | Incorporar movimiento de caminar. | Alta| En construcción| 
+| [CU02](CU02-Incorporar-movimiento-de-caminar) | Incorporar movimiento de caminar. | Alta| Hecho| 
 | [CU03](CU03-Incorporar-movimiento-de-correr) | Incorporar movimiento de correr.   | baja|  |
-| [CU04](CU04-Incorporar-movimiento-de-saltar) | Incorporar movimiento de saltar.   | Alta | |
+| [CU04](CU04-Incorporar-movimiento-de-saltar) | Incorporar movimiento de saltar.   | Alta | En construcción|
 | [CU05](CU05-Incorporar-acciones-de-la-pistola) | Incorporar acciones de la pistola.   | media | |
 | [CU06](CU06-Construir-sala) | Construir sala.   | Alta| |
 | [CU07](CU07-Implementar-desafío-buscar-y-recoger-objetos) | Implementar desafío buscar y recoger objetos.   | media | |
